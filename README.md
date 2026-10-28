@@ -74,9 +74,19 @@ Each commit links to the law's own words, and for anything that matters the law 
 
 ## How it is built
 
-The history is generated from the same data and the same code as the reader, so the text in this repository on any date is the text the reader shows for that date. The build script, the code it runs and the data it reads are in [`build/`](build/), byte for byte. The build is deterministic, and rebuilding from that data gives the same commits with the same hashes. [REPRODUCE.md](REPRODUCE.md) records the sources, every command, the software, the decisions made by hand. Once other repositories refer to this one, updates are added as new commits instead of rewriting it.
+The history is generated from the same data and the same code as the reader, so the text in this repository on any date is the text the reader shows for that date. The build script, the code it runs and the data it reads are in [`build/`](build/), byte for byte. The build is deterministic, and rebuilding from that data gives the same commits with the same hashes. [REPRODUCE.md](REPRODUCE.md) records the sources, every command, the software, the decisions made by hand and what an AI model did and did not do. Once other repositories refer to this one, updates are added as new commits instead of rewriting it.
 
 Built by [Lexifina](https://lexifina.com). For corrections, open an issue.
+
+## Updates, links and related work
+
+- [CHANGES.md](CHANGES.md): what changed in how this history is collected, recorded and checked, and when. The whole Code is being added; until it lands, this history covers the nine titles above.
+- [REPRODUCE.md](REPRODUCE.md): the sources, every command, the software, and what AI models did and did not do.
+- The reader: [lexifina.com/watch/us-code](https://lexifina.com/watch/us-code).
+- The post that explains the design: [Git for the US Code](https://lexifina.com/blog/git-for-the-us-code), and its [discussion on Hacker News](https://news.ycombinator.com/item?id=50268380).
+- The film of the reader: [YouTube](https://youtu.be/cbds9FC4IDs).
+- [lexifina/global-law](https://github.com/lexifina/global-law): this history alongside Lexifina's other law repositories (the German Basic Law, UK law, Swiss law and more), with one changelog of findings for all of them. Private for now.
+- Lexifina's working notes on git for law (for members of the Lexifina organisation): the [global git-law tracker](https://claude.ai/artifact/KiqJgRjPMc88zFvbvDoFMr), the [research on official legal sources for every country](https://claude.ai/artifact/DdS9F6yqpPZtV2i7FGQhYZ), and the [census of git-for-law projects](https://claude.ai/artifact/7vD8b7fJzEnCumUoLvi5Dh).
 
 ## License
 

@@ -101,17 +101,17 @@ These choices were made when the build was written, after looking at the data. T
 
 ## What AI models did
 
-**This repository** was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5** (model id `claude-opus-5-5`). It worked from a goal set by the user at Lexifina: to publish a git repository of the US Code history alongside the reader, applying the design argued for on lexifina.com. The model:
+**This repository** was built on 28 October 2026 by an AI model. It worked from a goal set by the user at Lexifina: to publish a git repository of the US Code history alongside the reader, applying the design argued for on lexifina.com. The model:
 
 - wrote `build/scripts/us-code-git.ts`, `us-code-git-check.ts`, `us-code-git-license.ts` and `us-code-git-reproduce.ts`, the README, this file and the licence;
 - moved the reader's text-on-a-date logic into `onDate.ts`, so the website and this history share it;
 - ran the commands above and tested the result. That covered the check, a rebuild compared hash for hash, the README's commands in bash and PowerShell, GitHub's rendering, and the current text of two sections against Cornell's Legal Information Institute.
 
-Testing found that every file was nested one level too shallow, and that was fixed before this file was written. The code that builds the data (step 1) and the reader were written earlier, in Claude Code sessions with the same model.
+Testing found that every file was nested one level too shallow, and that was fixed before this file was written. The code that builds the data (step 1) and the reader were written earlier, with the same model.
 
 **The data** has one place where a language model wrote text: the one-sentence summary of each change, and of each law, in the commit messages.
 
-- 347 of the 365 change summaries, and 37 of the 46 law summaries, were written when the data was built, by the backend's secondary model. On the build dates that was configured as OpenAI's `gpt-5.4-mini`, with `gpt-5.4-nano` as a fallback. The data does not record which of the two answered each request.
+- 347 of the 365 change summaries, and 37 of the 46 law summaries, were written when the data was built, by the backend's secondary model.
 - Each summary was checked by code before it was kept. Every number, dollar amount and quotation in it had to appear in the change's before or after text or in the law's instruction, and every change it cites had to exist.
 - A summary that failed was replaced by a sentence written by a rule from the replayed operations. The rest of the summaries were written that way.
 - The data marks each summary's source: `model, checked` or `rule`.
@@ -154,7 +154,7 @@ the short version above, which makes the nine-title history only.
   Each block was checked with global-law's `check_corpus.py` against global-law's pin and pushed as a fast-forward.
 - **Replay.** Title 26: 1757 of 3075 change records reproduced the next printed version exactly. The rest are
   committed as partly confirmed, publisher's note only, or "Printed text differs" under the printed version's name.
-- **AI.** These blocks were made by Claude Code (Claude Opus 5.5, `claude-opus-5-5`): it wrote the fixes, the append
+- **AI.** These blocks were made by an AI model: it wrote the fixes, the append
   script and this documentation, and ran the commands. No AI model wrote or edited legal text or chose a date.
 
 ### The end blocks, step by step
@@ -418,6 +418,6 @@ The code is in `build/history-2026-11-11/tools/`, byte for byte (it supersedes `
   file blobs; each title's "1994 edition: the start of this record" commit, which the block makes empty, is folded;
   checks the final tree equals the previous main's), `docs_pre.py`. OCR output can differ slightly between Tesseract
   versions; the checksums of the inputs and the per-title reports pin what this history was built from.
-- **AI.** These scripts were written by Claude Code (Claude Opus 5.5, `claude-opus-5-5`). No model wrote or edited any
+- **AI.** These scripts were written by an AI model. No model wrote or edited any
   legal text or commit message: the OCR engines read the scans, and every word, date and law in the commits comes from
   the scans, GovInfo's 1994 edition, and rules in the scripts.

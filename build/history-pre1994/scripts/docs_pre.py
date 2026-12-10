@@ -129,7 +129,7 @@ put in front the same way as their scans are read (each time a rewrite, announce
   file blobs; each title's "1994 edition: the start of this record" commit, which the block makes empty, is folded;
   checks the final tree equals the previous main's), `docs_pre.py`. OCR output can differ slightly between Tesseract
   versions; the checksums of the inputs and the per-title reports pin what this history was built from.
-- **AI.** These scripts were written by Claude Code (Claude Opus 5.5, `claude-opus-5-5`). No model wrote or edited any
+- **AI.** These scripts were written by an AI model. No model wrote or edited any
   legal text or commit message: the OCR engines read the scans, and every word, date and law in the commits comes from
   the scans, GovInfo's 1994 edition, and rules in the scripts.
 """

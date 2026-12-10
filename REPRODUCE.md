@@ -107,9 +107,9 @@ The code that builds this repository was written with AI tools. No model output 
 - moved the reader's text-on-a-date logic into `onDate.ts`, so the website and this history share it;
 - ran the commands above and tested the result. That covered the check, a rebuild compared hash for hash, the README's commands in bash and PowerShell, GitHub's rendering, and the current text of two sections against Cornell's Legal Information Institute.
 
-Testing found that every file was nested one level too shallow, and that was fixed before this file was written.
+Testing found that every file was nested one level too shallow, and that was fixed before this file was written. The code that builds the data (step 1) and the reader were written earlier, with the same model.
 
-- 347 of the 365 change summaries, and 37 of the 46 law summaries, were written when the data was built, by the backend's secondary model. On the build dates that was configured as OpenAI's `gpt-5.4-mini`, with `gpt-5.4-nano` as a fallback. The data does not record which of the two answered each request.
+- 347 of the 365 change summaries, and 37 of the 46 law summaries, were written when the data was built, by the backend's secondary model.
 - Each summary was checked by code before it was kept. Every number, dollar amount and quotation in it had to appear in the change's before or after text or in the law's instruction, and every change it cites had to exist.
 - A summary that failed was replaced by a sentence written by a rule from the replayed operations. The rest of the summaries were written that way.
 - The data marks each summary's source: `model, checked` or `rule`.

@@ -123,7 +123,7 @@ The user decided what was in scope and whether the repository is public. The wor
 ## Changes to this history after it was published
 
 - **28 October 2026.**
-  - The repository was published under `alan-yahya`, then made private on the user's instruction, then moved to the `lexifina` organisation.
+  - The repository was published under a personal account, then made private on the user's instruction, then moved to the `lexifina` organisation.
   - It was rebuilt once that day to fix the nesting of provisions, which changed every commit hash.
   - Lexifina's global-law repository refers to it, so this file and `build/` were then added in a commit of their own, keeping the published commits' hashes. A full rebuild puts them in the documentation commit instead.
 - **10 November 2026.** The record before 2017 was put in front of the history (owner's decision), which changed every

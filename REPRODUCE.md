@@ -121,6 +121,7 @@ The work has not been reviewed line by line by a lawyer. As the README says, for
 ## Changes to this history after it was published
 
 - **28 October 2026.**
+  - The repository was published under a personal account, then moved to the `lexifina` organisation.
   - It was rebuilt once that day to fix the nesting of provisions, which changed every commit hash.
   - Lexifina's global-law repository refers to it, so this file and `build/` were then added in a commit of their own, keeping the published commits' hashes. A full rebuild puts them in the documentation commit instead.
 - **10 November 2026.** The record before 2017 was put in front of the history, which changed every commit hash and

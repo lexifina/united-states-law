@@ -181,7 +181,7 @@ Added after the documentation commits above, without rewriting anything, exactly
 
 - **Code.** The same copy of `services/us_code_history` as title 26 (with its four general fixes), on the host with
   Python 3.12.10: `python -X utf8 -m services.us_code_history.build --title N --out out-all` for each title.
-- Most files came from the cache of the earlier builds.
+- **Sources** as above (GovInfo editions and public laws, OLRC release points).
 - **Commits.** `scripts/us-code-git-append.ts` onto the published head, as one block starting at `0a76bd9`;
   only law tags that did not exist yet were added. Checked with `us-code-git-check-block.ts` and global-law's
   `check_corpus.py`, pushed as a fast-forward.
